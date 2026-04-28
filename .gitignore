@@ -1,0 +1,11 @@
+# Node.js
+node_modules/
+.env
+
+# Android Studio
+.gradle/
+build/
+*/build/
+local.properties
+.idea/
+*.iml
